@@ -67,6 +67,7 @@ knowing.
 
 - [expire-on-purpose](https://github.com/zacharyrichter/expire-on-purpose): renewing the host certificates this architecture issues, with the monthly expiry check and the reasoning for Ansible over a secrets engine.
 - [diff-is-the-audit](https://github.com/zacharyrichter/diff-is-the-audit): the fleet standards the hosts behind this architecture are held to.
+- [deployer-holds-the-keys](https://github.com/zacharyrichter/deployer-holds-the-keys): the deployment tool that runs inside the management zone, what it can reach and who can sign in to it.
 
 ## License
 
